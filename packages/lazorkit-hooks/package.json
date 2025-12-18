@@ -1,0 +1,17 @@
+{
+  "name": "@lazorkit/hooks",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "private": true,
+  "peerDependencies": {
+    "@lazorkit/wallet-mobile-adapter": "*",
+    "@solana/web3.js": "*",
+    "react": "*"
+  },
+  "devDependencies": {
+    "@lazorkit/wallet-mobile-adapter": "^1.5.0",
+    "@solana/web3.js": "^1.98.4",
+    "@types/react": "^19.2.7",
+    "typescript": "^5.9.3"
+  }
+}
