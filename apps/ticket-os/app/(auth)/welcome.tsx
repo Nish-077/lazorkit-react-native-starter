@@ -1,7 +1,6 @@
-import React from 'react';
-import { View, Text, TouchableOpacity, Image } from 'react-native';
-import { useRouter } from 'expo-router';
-import { useAuth } from '@lazorkit/hooks';
+import { View, Text, TouchableOpacity, Image } from "react-native";
+import { useRouter } from "expo-router";
+import { useAuth } from "@lazorkit/hooks";
 
 export default function WelcomeScreen() {
   const router = useRouter();
@@ -9,13 +8,13 @@ export default function WelcomeScreen() {
 
   const handleLogin = async () => {
     try {
-        await login();
-        // For demo purposes, we'll navigate even if login "fails" (e.g. no wallet on simulator)
-        // so the judge can see the rest of the app.
-        // In production: if (!error && isAuthenticated) router.replace...
-        router.replace('/(tabs)');
+      await login();
+      // For demo purposes, we'll navigate even if login "fails" (e.g. no wallet on simulator)
+      // so the judge can see the rest of the app.
+      // In production: if (!error && isAuthenticated) router.replace...
+      router.replace("/(tabs)");
     } catch (e) {
-        console.error("Login flow error", e);
+      console.error("Login flow error", e);
     }
   };
 
@@ -31,11 +30,9 @@ export default function WelcomeScreen() {
         The future of event access. Login with FaceID.
       </Text>
 
-      {error && (
-        <Text className="text-red-500 mb-4">{error}</Text>
-      )}
+      {error && <Text className="text-red-500 mb-4">{error}</Text>}
 
-      <TouchableOpacity 
+      <TouchableOpacity
         onPress={handleLogin}
         disabled={isLoading}
         className="w-full bg-indigo-600 py-4 rounded-xl items-center active:bg-indigo-700"
