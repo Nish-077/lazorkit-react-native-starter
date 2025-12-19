@@ -18,4 +18,9 @@ config.resolver.nodeModulesPaths = [
 // 3. Force Metro to resolve (sub)dependencies only from the `nodeModulesPaths`
 config.resolver.disableHierarchicalLookup = true;
 
-module.exports = config;
+// 4. Ensure cjs (CommonJS) files are resolved, which some libs like css-tree might rely on indirectly
+config.resolver.sourceExts = [...config.resolver.sourceExts, 'cjs'];
+
+const { withNativeWind } = require('nativewind/metro');
+
+module.exports = withNativeWind(config, { input: './global.css' });

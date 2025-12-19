@@ -4,13 +4,13 @@
     "strict": true,
     "paths": {
       "@lazorkit/hooks": ["../../packages/lazorkit-hooks/index.ts"]
-    }
+    },
+    "jsxImportSource": "nativewind"
   },
   "include": [
     "**/*.ts",
     "**/*.tsx",
-    ".expo/types/**/*.ts",
-    "expo-env.d.ts",
-    "../../packages/lazorkit-hooks/**/*.ts"
+    "../../packages/lazorkit-hooks/**/*.ts",
+    "nativewind-env.d.ts"
   ]
 }
