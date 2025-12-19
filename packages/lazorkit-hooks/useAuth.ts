@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Alert } from "react-native";
+import { Alert, Platform } from "react-native";
 import * as Linking from "expo-linking";
 import { useWallet, LazorKitProvider } from "@lazorkit/wallet-mobile-adapter";
 import { AuthState } from "./types";
@@ -32,7 +32,7 @@ export const useAuth = () => {
           }
         : isDemoMode
         ? {
-            id: "demo_user",
+            id: "G473EkeR5gowVn8CRwKuD658wb8zQMFjbcp9d8vqa8Pg",
             // ---------------------------------------------------------
             // DEMO CREDENTIALS
             // Hardcoded valid Solana Devnet key for testing.
@@ -64,7 +64,11 @@ export const useAuth = () => {
       // ---------------------------------------------------------
 
       // FAIL SAFE: Switch to Demo Mode if SDK is missing (Simulator) or User cancels
-      if (e?.message?.includes("not found") || true) {
+      if (
+        e?.message?.includes("not found") ||
+        e?.message?.includes("connect") ||
+        Platform.OS !== "android"
+      ) {
         Alert.alert(
           "Demo Mode",
           "Wallet connection failed or timed out. Switching to Demo Mode.",

@@ -40,10 +40,6 @@ export const useGasless = () => {
 
       console.log("Gasless Transaction Buyer:", userPublicKey); // Debugging
 
-      if (!userPublicKey || userPublicKey.includes("Demo")) {
-        throw new Error(`Invalid User Public Key: ${userPublicKey}`);
-      }
-
       let buyer: PublicKey;
       try {
         buyer = new PublicKey(userPublicKey);
