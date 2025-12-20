@@ -15,7 +15,7 @@ We solved the two biggest friction points in Web3 mobile adoption:
 
 ## 🎥 Demo Video
 
-[![Watch the Demo](https://img.youtube.com/vi/PLACEHOLDER_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/PLACEHOLDER_VIDEO_ID)
+[![Watch the Demo]](https://youtu.be/wzBAIZuXyKU)
 
 _Click to watch the "Invisible" User Experience in action._
 
